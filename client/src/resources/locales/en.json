@@ -1,0 +1,14 @@
+{
+  "translation": {
+    "startPage": {
+      "say": "Say: "
+    },
+    "locale": "en-US",
+    "appTitle": "Population Challenge",
+    "format": {
+      "dateTime": "yyyy/MM/dd p",
+      "date": "yyyy/MM/dd",
+      "time": "p"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "translation": {
+    "startPage": {
+      "say": "Sage: "
+    },
+    "locale": "de-DE",
+    "appTitle": "Population Challenge",
+    "format": {
+      "dateTime": "dd.MM.yyyy HH:mm",
+      "date": "dd.MM.yyyy",
+      "time": "HH:mm"
+    }
+  }
+}
