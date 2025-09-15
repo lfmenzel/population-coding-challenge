@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 
 import { useAppDispatch } from "@/redux";
-import { fetchHello } from "@/api/hello.ts";
-import { setHello } from "@/redux/hello.ts";
+import { fetchHello } from "@/api/hello";
+import { setHello } from "@/redux/hello";
 
 export const useHello = () => {
   const dispatch = useAppDispatch();
@@ -10,7 +10,6 @@ export const useHello = () => {
 
   useEffect(() => {
     fetchHello().then(({ data }) => {
-      console.log(data);
       setLoading(true);
       dispatch(setHello(data));
       setLoading(false);
