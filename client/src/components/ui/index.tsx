@@ -10,6 +10,16 @@ export {
 export { Button } from "./button.tsx";
 export { buttonVariants } from "./buttonVariants.tsx";
 export {
+  Table,
+  TableHeader,
+  TableBody,
+  TableFooter,
+  TableHead,
+  TableRow,
+  TableCell,
+  TableCaption,
+} from "./table.tsx";
+export {
   Command,
   CommandDialog,
   CommandInput,

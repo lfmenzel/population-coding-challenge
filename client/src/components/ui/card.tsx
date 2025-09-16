@@ -1,6 +1,6 @@
 import { ComponentProps } from "react";
 
-import { cn } from "@/helper.ts";
+import { cn } from "@/helper";
 
 function Card({ className, ...props }: ComponentProps<"div">) {
   return (

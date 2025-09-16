@@ -16,15 +16,17 @@ import { configureStore } from "@reduxjs/toolkit";
 
 import appReduceer from "./app";
 import helloReduceer from "./hello";
+import populationReduceer from "./population";
 
 import { TypedUseSelectorHook, useDispatch, useSelector } from "react-redux";
 
 const rootReducer = combineReducers({
   app: appReduceer,
   hello: helloReduceer,
+  population: populationReduceer,
 });
 
-const whitelist: string[] = ["app"];
+const whitelist: string[] = ["app", "population"];
 
 const persistConfig: PersistConfig<ReturnType<typeof rootReducer>> = {
   key: "PopulationChallenge",

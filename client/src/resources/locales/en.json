@@ -1,7 +1,16 @@
 {
   "translation": {
+    "menu": {
+      "frame.unit": " Years"
+    },
     "startPage": {
-      "say": "Say: "
+      "say": "Say: ",
+      "population": "See Population Numbers"
+    },
+    "population": {
+      "header": "Population Numbers",
+      "totalPopulation": "Inhabitants: ",
+      "unit": " mill"
     },
     "locale": "en-US",
     "appTitle": "Population Challenge",

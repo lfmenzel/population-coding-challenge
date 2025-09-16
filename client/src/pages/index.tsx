@@ -1,1 +1,2 @@
-export { StartPage } from "@/pages/StartPage.tsx";
+export { StartPage } from "@/pages/StartPage";
+export { PopulationPage } from "@/pages/PopulationPage";

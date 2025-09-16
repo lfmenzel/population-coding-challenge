@@ -1,7 +1,16 @@
 {
   "translation": {
+    "menu": {
+      "frame.unit": " Jahre"
+    },
     "startPage": {
-      "say": "Sage: "
+      "say": "Sage: ",
+      "population": "Zeige Bevölkerungzahlen"
+    },
+    "population": {
+      "header": "Bevölkerungzahlen",
+      "totalPopulation": "Einwohner: ",
+      "unit": " mill"
     },
     "locale": "de-DE",
     "appTitle": "Population Challenge",

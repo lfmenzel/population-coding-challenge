@@ -1,13 +1,15 @@
 import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
+import { BrowserRouter, Routes } from "react-router-dom";
 
 import { useAppDispatch, useAppSelector } from "@/redux";
 import { setBreakpoint } from "@/redux/app.ts";
 import { cn, useLayout } from "@/helper.ts";
 import { BreakpointChecker } from "@/components/Common";
-import { StartPage } from "@/pages";
+import { StartPage, PopulationPage } from "@/pages";
 
 import "@/css/index.css";
+import { RouteComponent } from "@/components/Common/Route.tsx";
 
 export const App = () => {
   const {
@@ -39,8 +41,13 @@ export const App = () => {
         className="min-h-screen max-h-screen w-full p-2 md:p-4"
         ref={layoutRef}
       >
-        <StartPage />
-        <BreakpointChecker />
+        <BrowserRouter>
+          <Routes>
+            {RouteComponent("/", <StartPage />)}
+            {RouteComponent("/population", <PopulationPage />, false)}
+          </Routes>
+          <BreakpointChecker />
+        </BrowserRouter>
       </div>
     </main>
   );
