@@ -42,7 +42,7 @@ export const PopulationPage = () => {
         >
           <ArrowLeft className="h-4 w-4" />
         </Button>
-        <div className="w-full text-foreground grow pt-2 bg-background h-9.25">
+        <div className="w-full text-foreground grow pt-2 text-lg font-bold bg-background h-9.25">
           {t("population.header")}
         </div>
         <Switcher
@@ -59,10 +59,10 @@ export const PopulationPage = () => {
           <Configure />
         </div>
       </div>
-      <div className="items-center justify-center flex flex-col w-full my-20">
+      <div className="items-center justify-center flex flex-col w-full mt-15 mb-10">
         {populationData && (
-          <Tabs defaultValue="diagram" className="w-[80%]">
-            <TabsList className="w-full mb-20">
+          <Tabs defaultValue="diagram" className="w-[90%]">
+            <TabsList className="w-full mb-5">
               <TabsTrigger value="diagram">
                 {t(`population.tab.chart`)}
               </TabsTrigger>
@@ -73,7 +73,7 @@ export const PopulationPage = () => {
             <TabsContent value="diagram">
               <ChartComponent
                 data={populationData.data}
-                className="h-[300px] w-full"
+                className="h-[400px] w-full"
               />
             </TabsContent>
             <TabsContent value="table">

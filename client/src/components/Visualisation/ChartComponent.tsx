@@ -68,7 +68,7 @@ export const ChartComponent: FC<ChartComponentProps> = ({
             tickFormatter={(value) => {
               return `${value / 1000000}${t("population.unit")}`;
             }}
-            className="font-bold text-sm"
+            className="font-bold text-lg"
           />
           <Bar dataKey="totalPopulation" fill="var(--color-data)" radius={4} />
           <ChartTooltip
