@@ -72,13 +72,14 @@ export const ChartComponent: FC<ChartComponentProps> = ({
           />
           <Bar dataKey="totalPopulation" fill="var(--color-data)" radius={4} />
           <ChartTooltip
+            labelClassName="text-sm font-bold"
             content={
               <ChartTooltipContent
                 formatter={(value, name) => (
                   <div className="text-muted-foreground flex min-w-[130px] items-center text-sm">
                     {t(`population.${name}`)}
-                    <div className="text-foreground ml-auto flex items-baseline gap-0.5 font-mono font-medium tabular-nums">
-                      {value}
+                    <div className="text-foreground flex items-baseline gap-0.5 font-mono font-medium tabular-nums ml-2">
+                      {value.toLocaleString(t("locale"))}
                     </div>
                   </div>
                 )}

@@ -10,7 +10,11 @@
     "population": {
       "header": "Population Numbers",
       "totalPopulation": "Inhabitants: ",
-      "unit": " mill"
+      "unit": " Mio",
+      "tab": {
+        "chart": "Chart",
+        "table": "Table"
+      }
     },
     "locale": "en-US",
     "appTitle": "Population Challenge",

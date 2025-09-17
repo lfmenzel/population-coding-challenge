@@ -33,7 +33,7 @@ export const PopulationPage = () => {
   const [limit, setLimit] = useState(selectedLimit);
 
   return (
-    <div className="w-full h-full">
+    <div className="min-h-screen max-h-screen w-full overflow-y-auto overflow-x-hidden">
       <div className="flex flex-row w-full gap-1 sticky top-0 z-10 pb-4">
         <Button
           variant="outline"
@@ -42,7 +42,7 @@ export const PopulationPage = () => {
         >
           <ArrowLeft className="h-4 w-4" />
         </Button>
-        <div className="w-full text-foreground grow mt-2">
+        <div className="w-full text-foreground grow pt-2 bg-background h-9.25">
           {t("population.header")}
         </div>
         <Switcher
@@ -59,12 +59,16 @@ export const PopulationPage = () => {
           <Configure />
         </div>
       </div>
-      <div className="items-center justify-center flex flex-col w-full mt-20">
+      <div className="items-center justify-center flex flex-col w-full my-20">
         {populationData && (
           <Tabs defaultValue="diagram" className="w-[80%]">
             <TabsList className="w-full mb-20">
-              <TabsTrigger value="diagram">Diagram</TabsTrigger>
-              <TabsTrigger value="table">Table</TabsTrigger>
+              <TabsTrigger value="diagram">
+                {t(`population.tab.chart`)}
+              </TabsTrigger>
+              <TabsTrigger value="table">
+                {t(`population.tab.table`)}
+              </TabsTrigger>
             </TabsList>
             <TabsContent value="diagram">
               <ChartComponent

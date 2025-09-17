@@ -27,9 +27,11 @@ export const TableComponent: FC<TableComponentProps> = ({
           {headers &&
             headers.map((header, index) => {
               return (
-                <TableHead key={`header-${index}`} className="font-bold">
-                  {header}
-                </TableHead>
+                index != 0 && (
+                  <TableHead key={`header-${index}`} className="font-bold">
+                    {header}
+                  </TableHead>
+                )
               );
             })}
         </TableRow>
@@ -44,9 +46,11 @@ export const TableComponent: FC<TableComponentProps> = ({
               >
                 {Object.keys(row).map((columnKey, columnIndex) => {
                   return (
-                    <TableCell key={`column-${rowIndex}-${columnIndex}`}>
-                      {row[columnKey]}
-                    </TableCell>
+                    columnIndex != 0 && (
+                      <TableCell key={`column-${rowIndex}-${columnIndex}`}>
+                        {row[columnKey]}
+                      </TableCell>
+                    )
                   );
                 })}
               </TableRow>
