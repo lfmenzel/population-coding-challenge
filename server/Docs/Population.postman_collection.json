@@ -1,0 +1,466 @@
+{
+	"info": {
+		"_postman_id": "668f9ec4-194f-486f-ab13-4ace8ddde155",
+		"name": "Population",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "44721408",
+		"_collection_link": "https://larsmenzel-2625380.postman.co/workspace/Bahn~3d0251b0-f8ef-47bd-a2f2-053ec7a023f5/collection/44721408-668f9ec4-194f-486f-ab13-4ace8ddde155?action=share&source=collection_link&creator=44721408"
+	},
+	"item": [
+		{
+			"name": "helloName",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{token}}",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:3000/api/helloName?name=Lars",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"helloName"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "Lars"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "helloName",
+					"originalRequest": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{token}}",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:3000/api/helloName?name=Eye%20Able",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"helloName"
+							],
+							"query": [
+								{
+									"key": "name",
+									"value": "Eye%20Able"
+								}
+							]
+						}
+					},
+					"status": "Internal Server Error",
+					"code": 500,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "http://localhost:4200"
+						},
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "50"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"32-RjatquKQnv9zN//tKuRCu6ll1mc\""
+						},
+						{
+							"key": "Date",
+							"value": "Thu, 18 Sep 2025 11:57:35 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"error\": \"Missing required query parameter: name\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Signup",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n\"username\": \"Lars\",\n\"password\": \"password\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/signup",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"signup"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Signup",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n\"username\": \"Lars\",\n\"password\": \"password\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/signup",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"signup"
+							]
+						}
+					},
+					"status": "Created",
+					"code": 201,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "http://localhost:4200"
+						},
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Content-Type",
+							"value": "text/html; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "12"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"c-4VmhvoV3D5N5n+ODRiUzQvjg3TE\""
+						},
+						{
+							"key": "Date",
+							"value": "Thu, 18 Sep 2025 11:55:53 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "User created"
+				}
+			]
+		},
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n\"username\": \"Lars\",\n\"password\": \"password\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"login"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Login",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n\"username\": \"Lars\",\n\"password\": \"password\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"login"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "http://localhost:4200"
+						},
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "161"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"a1-+YzE7G/IQr3newK5Xy5cNXzomvI\""
+						},
+						{
+							"key": "Date",
+							"value": "Thu, 18 Sep 2025 11:56:01 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJMYXJzIiwiaWF0IjoxNzU4MTk2NTYxLCJleHAiOjE3NTgyMDAxNjF9.cF6VwNDRFu0Bxx3bzdzQbDO1p_3R27t5RET5MZLbJtg\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Population",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://honolulu-api.datausa.io/tesseract/data.jsonrecords?cube=pums_5&drilldowns=Nation,Year&measures=Total+Population&limit=3",
+					"protocol": "https",
+					"host": [
+						"honolulu-api",
+						"datausa",
+						"io"
+					],
+					"path": [
+						"tesseract",
+						"data.jsonrecords"
+					],
+					"query": [
+						{
+							"key": "cube",
+							"value": "pums_5"
+						},
+						{
+							"key": "drilldowns",
+							"value": "Nation,Year"
+						},
+						{
+							"key": "measures",
+							"value": "Total+Population"
+						},
+						{
+							"key": "limit",
+							"value": "3"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Population",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://honolulu-api.datausa.io/tesseract/data.jsonrecords?cube=pums_5&drilldowns=Nation,Year&measures=Total+Population&limit=10",
+							"protocol": "https",
+							"host": [
+								"honolulu-api",
+								"datausa",
+								"io"
+							],
+							"path": [
+								"tesseract",
+								"data.jsonrecords"
+							],
+							"query": [
+								{
+									"key": "cube",
+									"value": "pums_5"
+								},
+								{
+									"key": "drilldowns",
+									"value": "Nation,Year"
+								},
+								{
+									"key": "measures",
+									"value": "Total+Population"
+								},
+								{
+									"key": "limit",
+									"value": "10"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.18.0 (Ubuntu)"
+						},
+						{
+							"key": "Date",
+							"value": "Thu, 18 Sep 2025 11:49:48 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "X-Tesseract-Cache",
+							"value": "MISS"
+						},
+						{
+							"key": "X-Tesseract-Columns",
+							"value": "Nation ID,Nation,Year,Total Population"
+						},
+						{
+							"key": "X-Tesseract-Queryrows",
+							"value": "10"
+						},
+						{
+							"key": "X-Tesseract-Totalrows",
+							"value": "11"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Control-Allow-Methods",
+							"value": "GET, POST, OPTIONS, PUT, DELETE"
+						},
+						{
+							"key": "X-Cache-Status",
+							"value": "HIT"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"annotations\": {\n        \"dataset_name\": \"ACS PUMS 5-Year Estimate\",\n        \"source_name\": \"Census Bureau\",\n        \"table\": \"PUMS 5\",\n        \"topic\": \"Diversity\",\n        \"dataset_link\": \"https://www.census.gov/programs-surveys/acs/microdata.html\",\n        \"subtopic\": \"Demographics\",\n        \"hidden_measures\": \"ygbpop RCA,ygopop RCA,ygipop RCA,yocpop RCA,yiopop RCA,ycbpop RCA\",\n        \"source_description\": \"The American Community Survey (ACS) Public Use Microdata Sample (PUMS) files are a set of untabulated records about individual people or housing units. The Census Bureau produces the PUMS files so that data users can create custom tables that are not available through pretabulated (or summary) ACS data products.\"\n    },\n    \"page\": {\n        \"limit\": 10,\n        \"offset\": 0,\n        \"total\": 11\n    },\n    \"columns\": [\n        \"Nation ID\",\n        \"Nation\",\n        \"Year\",\n        \"Total Population\"\n    ],\n    \"data\": [\n        {\n            \"Nation ID\": \"\",\n            \"Nation\": \"\",\n            \"Year\": 2022,\n            \"Total Population\": 505275\n        },\n        {\n            \"Nation ID\": \"01000US\",\n            \"Nation\": \"United States\",\n            \"Year\": 2014,\n            \"Total Population\": 317746050\n        },\n        {\n            \"Nation ID\": \"01000US\",\n            \"Nation\": \"United States\",\n            \"Year\": 2015,\n            \"Total Population\": 320098097\n        },\n        {\n            \"Nation ID\": \"01000US\",\n            \"Nation\": \"United States\",\n            \"Year\": 2016,\n            \"Total Population\": 322087547\n        },\n        {\n            \"Nation ID\": \"01000US\",\n            \"Nation\": \"United States\",\n            \"Year\": 2017,\n            \"Total Population\": 324473371\n        },\n        {\n            \"Nation ID\": \"01000US\",\n            \"Nation\": \"United States\",\n            \"Year\": 2018,\n            \"Total Population\": 326289973\n        },\n        {\n            \"Nation ID\": \"01000US\",\n            \"Nation\": \"United States\",\n            \"Year\": 2019,\n            \"Total Population\": 328016243\n        },\n        {\n            \"Nation ID\": \"01000US\",\n            \"Nation\": \"United States\",\n            \"Year\": 2020,\n            \"Total Population\": 329824952\n        },\n        {\n            \"Nation ID\": \"01000US\",\n            \"Nation\": \"United States\",\n            \"Year\": 2021,\n            \"Total Population\": 333036757\n        },\n        {\n            \"Nation ID\": \"01000US\",\n            \"Nation\": \"United States\",\n            \"Year\": 2022,\n            \"Total Population\": 333864701\n        }\n    ]\n}"
+				}
+			]
+		}
+	]
+}
