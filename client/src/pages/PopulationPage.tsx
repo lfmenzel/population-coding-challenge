@@ -7,7 +7,7 @@ import { Configure, Switcher } from "@/components/Common";
 import { setSelectedLimit } from "@/redux/population.ts";
 import { useAppDispatch, useAppSelector } from "@/redux";
 import { Button } from "@/components/ui";
-import { usePopulation } from "@/hooks/usePopulation.ts";
+import { usePopulation } from "@/hooks/";
 import { TableComponent } from "@/components/Visualisation/TableComponent.tsx";
 import {
   Tabs,

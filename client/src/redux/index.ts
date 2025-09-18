@@ -17,6 +17,7 @@ import { configureStore } from "@reduxjs/toolkit";
 import appReduceer from "./app";
 import helloReduceer from "./hello";
 import populationReduceer from "./population";
+import userReduceer from "./user";
 
 import { TypedUseSelectorHook, useDispatch, useSelector } from "react-redux";
 
@@ -24,6 +25,7 @@ const rootReducer = combineReducers({
   app: appReduceer,
   hello: helloReduceer,
   population: populationReduceer,
+  user: userReduceer,
 });
 
 const whitelist: string[] = ["app", "population"];

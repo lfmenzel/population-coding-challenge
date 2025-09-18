@@ -11,7 +11,6 @@ export const usePopulation = () => {
     (state) => state.population.selectedLimit,
   );
 
-  //TODO take offset into account
   useEffect(() => {
     fetchPopulation(selectedLimit, 4).then(({ data }) => {
       setLoading(true);
