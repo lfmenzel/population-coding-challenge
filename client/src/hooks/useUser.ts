@@ -3,6 +3,7 @@ import { signup } from "@/api/signup.ts";
 import { login } from "@/api/login.ts";
 import { useAppDispatch } from "@/redux";
 import { clearToken, setPassword, setToken, setUsername } from "@/redux/user";
+import { setHelloName } from "@/redux/hello.ts";
 
 export const useUser = () => {
   const dispatch = useAppDispatch();
@@ -21,6 +22,7 @@ export const useUser = () => {
 
   const logoutUser = () => {
     dispatch(clearToken());
+    dispatch(setHelloName(undefined));
   };
 
   return { signupUser, loginUser, logoutUser };
