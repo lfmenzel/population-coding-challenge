@@ -16,7 +16,8 @@
     },
     "startPage": {
       "say": "Say: ",
-      "population": "See Population Numbers"
+      "population": "See Population Numbers",
+      "header": "Coding Challenge"
     },
     "population": {
       "header": "Population Numbers",

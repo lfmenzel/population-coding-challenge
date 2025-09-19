@@ -16,7 +16,8 @@
     },
     "startPage": {
       "say": "Sage: ",
-      "population": "Zeige Bevölkerungzahlen"
+      "population": "Zeige Bevölkerungzahlen",
+      "header": "Coding Challenge"
     },
     "population": {
       "header": "Bevölkerungzahlen",

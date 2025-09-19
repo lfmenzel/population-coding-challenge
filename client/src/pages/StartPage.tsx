@@ -5,6 +5,7 @@ import { useAppSelector } from "@/redux";
 import { Button } from "@/components/ui";
 import { useHello, useHelloName, useUser } from "@/hooks";
 import { Header } from "@/components/Common";
+import { MenuSM } from "@/components/menu";
 
 export const StartPage = () => {
   const { t } = useTranslation();
@@ -19,7 +20,12 @@ export const StartPage = () => {
   const { username, password, token } = useAppSelector((state) => state.user);
 
   return (
-    <div className="flex flex-col w-full h-full gap-1 p-2">
+    <div className="min-h-screen max-h-screen w-full overflow-y-auto overflow-x-hidden">
+      <MenuSM>
+        <div className="w-full text-foreground grow pt-2 text-lg font-bold bg-background h-9.25">
+          {t("startPage.header")}
+        </div>
+      </MenuSM>
       <Header label="task.1a" />
       <div className="w-full text-foreground text-2xl">{hello}</div>
       <Header label="task.1b" />
@@ -30,7 +36,7 @@ export const StartPage = () => {
           </Button>
         )}
         {username && !token && (
-          <Button onClick={() => loginUser(username, password)}>
+          <Button onClick={() => loginUser(username, password || "")}>
             {t("user.login")}
           </Button>
         )}

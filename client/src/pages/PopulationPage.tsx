@@ -16,6 +16,7 @@ import {
   TabsTrigger,
 } from "@/components/ui/tabs.tsx";
 import { ChartComponent } from "@/components/Visualisation/ChartComponent.tsx";
+import { MenuSM } from "@/components/menu";
 
 export const PopulationPage = () => {
   const { t } = useTranslation();
@@ -34,14 +35,7 @@ export const PopulationPage = () => {
 
   return (
     <div className="min-h-screen max-h-screen w-full overflow-y-auto overflow-x-hidden">
-      <div className="flex flex-row w-full gap-1 sticky top-0 z-10 pb-4">
-        <Button
-          variant="outline"
-          onClick={() => navigate("/")}
-          className="w-10"
-        >
-          <ArrowLeft className="h-4 w-4" />
-        </Button>
+      <MenuSM backButton={true}>
         <div className="w-full text-foreground grow pt-2 text-lg font-bold bg-background h-9.25">
           {t("population.header")}
         </div>
@@ -55,10 +49,7 @@ export const PopulationPage = () => {
           unit={t("menu.frame.unit")}
           className="w-20"
         />
-        <div className="hidden xs:flex xs:hflex-row gap-1">
-          <Configure />
-        </div>
-      </div>
+      </MenuSM>
       <div className="items-center justify-center flex flex-col w-full mt-15 mb-10">
         {populationData && (
           <Tabs defaultValue="diagram" className="w-[90%]">
