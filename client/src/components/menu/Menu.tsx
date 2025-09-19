@@ -1,5 +1,4 @@
 import { type FC, ReactNode } from "react";
-import { useTranslation } from "react-i18next";
 
 import { cn } from "@/helper.ts";
 import { Button } from "@/components/ui";

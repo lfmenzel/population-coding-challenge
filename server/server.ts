@@ -57,7 +57,7 @@ app.post(
   ],
   async (req, res) => {
     const { username, password } = req.body;
-    users = []; //TODO just for testing
+    users = []; //TODO just for testing, use a database
     const errors = validationResult(req);
     if (!errors.isEmpty())
       return res.status(400).json({ errors: errors.array() });

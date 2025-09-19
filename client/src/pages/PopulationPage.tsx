@@ -1,12 +1,9 @@
 import { useTranslation } from "react-i18next";
 import { useState } from "react";
-import { useNavigate } from "react-router";
-import { ArrowLeft } from "lucide-react";
 
-import { Configure, Switcher } from "@/components/Common";
+import { Switcher } from "@/components/Common";
 import { setSelectedLimit } from "@/redux/population.ts";
 import { useAppDispatch, useAppSelector } from "@/redux";
-import { Button } from "@/components/ui";
 import { usePopulation } from "@/hooks/";
 import { TableComponent } from "@/components/Visualisation/TableComponent.tsx";
 import {
@@ -20,8 +17,6 @@ import { MenuSM } from "@/components/menu";
 
 export const PopulationPage = () => {
   const { t } = useTranslation();
-
-  const navigate = useNavigate();
 
   usePopulation();
 
