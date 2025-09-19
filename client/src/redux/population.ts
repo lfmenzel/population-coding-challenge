@@ -7,7 +7,7 @@ interface populationState {
 }
 
 const initialState: populationState = {
-  selectedLimit: "3",
+  selectedLimit: "5",
 };
 
 export const populationSlice = createSlice({

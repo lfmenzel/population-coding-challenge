@@ -1,5 +1,16 @@
 {
   "translation": {
+    "user": {
+      "signup": "Registrieren",
+      "login": "Anmelden",
+      "hello": "Hallo",
+      "logout": "Abmelden"
+    },
+    "task": {
+      "1a.label": "Aufgabe 1A",
+      "1b.label": "Aufgabe 1B",
+      "2.label": "Aufgabe 2"
+    },
     "menu": {
       "frame.unit": " Jahre"
     },

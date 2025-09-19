@@ -1,5 +1,16 @@
 {
   "translation": {
+    "user": {
+      "signup": "Signup",
+      "login": "Login",
+      "hello": "Hello",
+      "logout": "Logout"
+    },
+    "task": {
+      "1a.label": "Task 1A",
+      "1b.label": "Task 1B",
+      "2.label": "Task 2"
+    },
     "menu": {
       "frame.unit": " Years"
     },
