@@ -4,7 +4,6 @@ import { useState } from "react";
 import { Switcher } from "@/components/Common";
 import { setSelectedLimit } from "@/redux/population.ts";
 import { useAppDispatch, useAppSelector } from "@/redux";
-import { usePopulation } from "@/hooks/";
 import { TableComponent } from "@/components/Visualisation/TableComponent.tsx";
 import {
   Tabs,
@@ -17,8 +16,6 @@ import { MenuSM } from "@/components/menu";
 
 export const PopulationPage = () => {
   const { t } = useTranslation();
-
-  usePopulation();
 
   const dispatch = useAppDispatch();
   const { selectedLimit, populationData } = useAppSelector(

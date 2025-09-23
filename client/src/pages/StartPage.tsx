@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 
 import { useAppSelector } from "@/redux";
 import { Button } from "@/components/ui";
-import { useHello, useHelloName, useUser } from "@/hooks";
+import { useHello, useHelloName, usePopulation, useUser } from "@/hooks";
 import { Header } from "@/components/Common";
 import { MenuSM } from "@/components/menu";
 
@@ -15,6 +15,8 @@ export const StartPage = () => {
   useHello();
 
   const { getHelloName } = useHelloName();
+  const { getPopulation } = usePopulation();
+
   const { signupUser, loginUser, logoutUser } = useUser();
   const { hello, helloName } = useAppSelector((state) => state.hello);
   const { username, password, token } = useAppSelector((state) => state.user);
@@ -52,7 +54,13 @@ export const StartPage = () => {
       </div>
       <Header label="task.2" />
       <div className="my-10">
-        <Button onClick={() => navigate("/population")} className="max-w-50">
+        <Button
+          onClick={() => {
+            getPopulation(token || "");
+            navigate("/population");
+          }}
+          className="max-w-50"
+        >
           {t("startPage.population")}
         </Button>
       </div>

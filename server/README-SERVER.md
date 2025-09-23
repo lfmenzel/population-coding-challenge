@@ -9,6 +9,8 @@
 `npm run server`
 
 ## Start Server dockerized:
+`colima start` (or another dockerized solution)
+
 `docker compose up --build`
 
 

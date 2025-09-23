@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 import { useAppDispatch, useAppSelector } from "@/redux";
 import { setPopulationData } from "@/redux/population.ts";
@@ -11,15 +11,20 @@ export const usePopulation = () => {
     (state) => state.population.selectedLimit,
   );
 
-  useEffect(() => {
-    fetchPopulation(selectedLimit, 4).then(({ data }) => {
-      setLoading(true);
-      dispatch(setPopulationData(data));
-      setLoading(false);
-    });
-  }, [dispatch, selectedLimit]);
+  const getPopulation = (token?: string) => {
+    if (token) {
+      fetchPopulation(selectedLimit, "4", token).then(({ data }) => {
+        setLoading(true);
+        dispatch(setPopulationData(data));
+        setLoading(false);
+      });
+    } else {
+      dispatch(setPopulationData([]));
+    }
+  };
 
   return {
+    getPopulation,
     loading,
   };
 };

@@ -105,7 +105,7 @@ app.get("/api/hello", async (req, res) => {
   }
 });
 
-app.get("/api/population", async (req, res) => {
+app.get("/api/population", authToken, async (req, res) => {
   try {
     const limit = req.query.limit;
     //TOOD use offset to show latest data, seems to be not working

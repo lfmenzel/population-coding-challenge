@@ -16,6 +16,7 @@ export interface Population {
 export const fetchPopulation = async (
   limit: string,
   offset: string,
+  token?: string,
 ): Promise<Population> => {
   const params = {
     limit: limit,
@@ -26,7 +27,16 @@ export const fetchPopulation = async (
   const serverPort = import.meta.env.VITE_SERVER_PORT || 3000;
   const serverURL = `${serverHOST}:${serverPort}`;
 
+  let headers = {};
+
+  if (token) {
+    headers = {
+      Authorization: `token ${token}`,
+    };
+  }
+
   return axios.get(`${serverURL}/api/population`, {
     params: params,
+    headers: headers,
   });
 };
