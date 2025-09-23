@@ -35,8 +35,15 @@ export const App = () => {
     }
   }, [language, changeLanguage]);
 
+  const { token } = useAppSelector((state) => state.user);
+
   return (
-    <main className={cn("h-full text-center bg-background overflow-hidden")}>
+    <main
+      className={cn(
+        token ? "hue-rotate-30" : "hue-rotate-0",
+        "h-full text-center overflow-hidden bg-background",
+      )}
+    >
       <div
         className="min-h-screen max-h-screen w-full p-2 md:p-4"
         ref={layoutRef}

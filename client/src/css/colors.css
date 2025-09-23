@@ -3,22 +3,22 @@
 @import "./tailwind-colors.css";
 
 :root, [data-theme='light'] {
-  --colors-accent: var(--tailwind-colors-zinc-100);
-  --colors-accent-foreground: var(--tailwind-colors-zinc-900);
-  --colors-background: var(--tailwind-colors-base-white);
+  --colors-accent: rgb(255, 246, 235);
+  --colors-accent-foreground: rgb(178, 130, 13);
+  --colors-background: rgb(255, 240, 220);
   --colors-border: var(--tailwind-colors-zinc-200);
   --colors-card: var(--tailwind-colors-base-white);
   --colors-card-foreground: var(--tailwind-colors-zinc-950);
   --colors-destructive: var(--tailwind-colors-red-600);
   --colors-destructive-foreground: var(--tailwind-colors-red-50);
-  --colors-foreground: var(--tailwind-colors-zinc-900);
+  --colors-foreground: rgb(148, 110, 3);
   --colors-input: var(--tailwind-colors-zinc-200);
-  --colors-muted: var(--tailwind-colors-zinc-100);
-  --colors-muted-foreground: var(--tailwind-colors-zinc-500);
-  --colors-popover: var(--tailwind-colors-base-white);
-  --colors-popover-foreground: var(--tailwind-colors-zinc-950);
-  --colors-primary: var(--tailwind-colors-zinc-900);
-  --colors-primary-foreground: var(--tailwind-colors-zinc-50);
+  --colors-muted: rgb(225, 210, 190);
+  --colors-muted-foreground: rgb(74, 55, 1);
+  --colors-popover: rgb(245, 245, 220);
+  --colors-popover-foreground: rgb(74, 55, 1);
+  --colors-primary: rgb(148, 110, 3);
+  --colors-primary-foreground: rgb(255, 240, 230);
   --colors-ring: var(--tailwind-colors-zinc-900);
   --colors-secondary: var(--tailwind-colors-zinc-100);
   --colors-secondary-foreground: var(--tailwind-colors-zinc-900);
@@ -58,21 +58,21 @@
 
 .dark, [data-theme='dark'] {
   --colors-accent: var(--tailwind-colors-zinc-800);
-  --colors-accent-foreground: var(--tailwind-colors-zinc-50);
-  --colors-background: var(--tailwind-colors-zinc-950);
+  --colors-accent-foreground: rgb(240, 240, 113);
+  --colors-background: rgb(24, 21, 10);
   --colors-border: var(--tailwind-colors-zinc-800);
   --colors-card: var(--tailwind-colors-zinc-950);
   --colors-card-foreground: var(--tailwind-colors-zinc-50);
   --colors-destructive: var(--tailwind-colors-red-900);
   --colors-destructive-foreground: var(--tailwind-colors-red-50);
-  --colors-foreground: var(--tailwind-colors-zinc-50);
+  --colors-foreground: rgb(248, 210, 103);
   --colors-input: var(--tailwind-colors-zinc-800);
-  --colors-muted: var(--tailwind-colors-zinc-800);
-  --colors-muted-foreground: var(--tailwind-colors-zinc-400);
+  --colors-muted: rgb(12, 10, 5);
+  --colors-muted-foreground: rgb(124, 105, 52);
   --colors-popover: var(--tailwind-colors-zinc-950);
-  --colors-popover-foreground: var(--tailwind-colors-zinc-50);
-  --colors-primary: var(--tailwind-colors-zinc-50);
-  --colors-primary-foreground: var(--tailwind-colors-zinc-900);
+  --colors-popover-foreground: rgb(248, 230, 113);
+  --colors-primary: rgb(248, 210, 103);
+  --colors-primary-foreground: rgb(24, 21, 10);
   --colors-ring: var(--tailwind-colors-zinc-300);
   --colors-secondary: var(--tailwind-colors-zinc-800);
   --colors-secondary-foreground: var(--tailwind-colors-zinc-50);
